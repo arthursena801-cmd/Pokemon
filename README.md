@@ -51,4 +51,45 @@ Giovanni – Ginásio de Viridian (tipo Terra)
 
 
 Além dos ginásios, Red enfrenta a Equipe Rocket, uma organização criminosa que explora Pokémon para lucro e poder. Ele derrota Giovanni, o líder da equipe — que também é o último Líder de Ginásio!
+A Liga Pokémon
+Após conquistar todas as insígnias, Red desafia a Liga Pokémon, localizada na Indigo Plateau. Lá, ele enfrenta os membros da Elite dos Quatro:
+Lorelei (tipo Gelo)
+
+
+Bruno (tipo Lutador)
+
+
+Agatha (tipo Fantasma)
+
+
+Lance (tipo Dragão)
+
+
+Por fim, Red enfrenta Blue, que se tornou o Campeão da Liga pouco antes de sua chegada.
+ Após uma batalha intensa, Red sai vitorioso e se torna o Campeão de Kanto.
+
+ O Encontro Final
+Após sua vitória, Red decide se afastar do mundo para continuar seu treinamento.
+ Anos depois, ele é encontrado no topo do Monte Silver, uma montanha coberta de neve e repleta de Pokémon poderosos.
+ Quando o jogador o enfrenta em Pokémon Gold, Silver e Crystal, Red possui uma equipe lendária, com seu Pikachu no nível 88 — o mais forte dos jogos clássicos.
+
+Curiosidades
+Red é considerado o treinador mais poderoso da história Pokémon.
+
+
+Seu design inspirou vários protagonistas de jogos posteriores, como Ash Ketchum no anime.
+
+
+No mangá, Red captura Pokémon lendários e enfrenta ameaças muito maiores, como a Equipe Rocket em sua forma mais sombria.
+
+
+Red raramente fala, o que aumenta o mistério e a admiração dos fãs.
+
+
+
+ Galeria de Imagens
+
+
+
+
 
