@@ -88,7 +88,12 @@ Red raramente fala, o que aumenta o mistério e a admiração dos fãs.
 
 
  Galeria de Imagens
-
+![https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/d3a66d2f-3be9-4c78-a747-a7a8d8339e68/d8xkbhn-27cce107-2a12-4f40-9783-47d2e1031cd7.jpg/v1/fill/w_1024,h_576,q_75,strp/kanto_badges_wallpaper_by_caeruleumregium_d8xkbhn-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NTc2IiwicGF0aCI6Ii9mL2QzYTY2ZDJmLTNiZTktNGM3OC1hNzQ3LWE3YThkODMzOWU2OC9kOHhrYmhuLTI3Y2NlMTA3LTJhMTItNGY0MC05NzgzLTQ3ZDJlMTAzMWNkNy5qcGciLCJ3aWR0aCI6Ijw9MTAyNCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.Z1CYBIEezN9BgLGCkcw2m97AaHli9kqHedCpcHr1SmM]()
+ 
+ Conclusão
+A história de Red em Kanto é a base do universo Pokémon.
+ Ela representa o espírito da aventura, a amizade com os Pokémon e a busca por ser o melhor.
+ Mesmo décadas depois do lançamento dos jogos originais, Red continua sendo um ícone atemporal — o símbolo do verdadeiro Mestre Pokémon.
 
 
 
