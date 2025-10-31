@@ -22,3 +22,33 @@ Red começa sua aventura em Pallet Town, uma pequena cidade onde vive com sua m�
 
 
 Além disso, Red tem um rival de infância: Blue, neto do Professor Oak. A rivalidade entre os dois motiva Red a treinar e se tornar mais forte.
+
+ Confrontos e Desafios
+Durante sua jornada, Red enfrenta diversos Líderes de Ginásio, cada um com uma equipe de Pokémon especializada em um tipo.
+ Entre eles estão:
+Brock – Ginásio de Pewter (tipo Pedra)
+
+
+Misty – Ginásio de Cerulean (tipo Água)
+
+
+Lt. Surge – Ginásio de Vermilion (tipo Elétrico)
+
+
+Erika – Ginásio de Celadon (tipo Planta)
+
+
+Koga – Ginásio de Fuchsia (tipo Veneno)
+
+
+Sabrina – Ginásio de Saffron (tipo Psíquico)
+
+
+Blaine – Ginásio de Cinnabar (tipo Fogo)
+
+
+Giovanni – Ginásio de Viridian (tipo Terra)
+
+
+Além dos ginásios, Red enfrenta a Equipe Rocket, uma organização criminosa que explora Pokémon para lucro e poder. Ele derrota Giovanni, o líder da equipe — que também é o último Líder de Ginásio!
+
