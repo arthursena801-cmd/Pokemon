@@ -14,7 +14,6 @@ Red começa sua aventura em Pallet Town, uma pequena cidade onde vive com sua m�
  Os jogadores podem escolher entre três Pokémon iniciais:
  Squirtle (tipo Água)
 
-
  Charmander (tipo Fogo)
 
 
